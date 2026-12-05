@@ -20,7 +20,7 @@ reassignment suggestions — all driven by the FastAPI backend.
 
 ```bash
 # Install dependencies
-npm install
+bun install
 
 # (Optional) configure the backend URL
 # Only needed if the backend runs on a different port or host
@@ -41,7 +41,7 @@ No `.env.local` is required if the backend is on `localhost:8000`.
 ## Running
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 Open **http://localhost:3000** in your browser.
@@ -111,6 +111,6 @@ Backend (FastAPI :8000)
 ## Building for production
 
 ```bash
-npm run build
-npm start
+bun run build
+bun run start
 ```

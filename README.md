@@ -58,8 +58,8 @@ Swagger UI → `http://localhost:8000/docs`
 
 ```bash
 cd coverageiq
-npm install
-npm run dev
+bun install
+bun run dev
 ```
 
 App → `http://localhost:3000`
