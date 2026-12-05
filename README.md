@@ -85,7 +85,7 @@ App → `http://localhost:3000`
 | `CLERK_SECRET_KEY` | Clerk secret key |
 | `NEXT_PUBLIC_API_URL` | Backend base URL (default: `http://localhost:8000`) |
 
-See `credentials.js` in the frontend for the hardcoded admin account. Create that user in your [Clerk dashboard](https://dashboard.clerk.com) before first login.
+Create an admin user (email + password) in your [Clerk dashboard](https://dashboard.clerk.com) before first login. Do not commit credentials to the repo.
 
 ---
 
